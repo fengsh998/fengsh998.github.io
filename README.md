@@ -120,7 +120,7 @@ markdown语法参考
      height="550"
      style="max-width: 100%;">
 
-示例二：
+示例二：Png,jpg,svg
 ![图片描述](/assets/articles/xxxx.svg){:width="600px" height="550px"}
 
 关于_posts中的的文章排序：
