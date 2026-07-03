@@ -61,7 +61,7 @@ $$ V = L⋅ \frac{di}{dt} $$
 
 直流电源5V，负载R=1K，电感L= 1H，求电流最大时的爬升时间？
 
-![img](/assets/articles/ic/elements/Imax.jpg)
+![img](/assets/articles/ic/elements/imax.jpg)
 
 在电路合闸瞬间，电感相当于“断路”（电流为 0），电流从 0 开始增长。公式为：
 
