@@ -13,7 +13,7 @@ typora-root-url: ..
 
 **欧姆定律**
 
-![img](/assets/articles/ic/elements/om.jpg)
+![img](/assets/articles/ic/elements/om.jpg){:width="300px" height="150px"}
 
 $$ V = I⋅R $$
 
@@ -28,7 +28,7 @@ $$ V = I⋅R $$
 ### 电感
 电路符号：L，无极性
 
-![img](/assets/articles/ic/elements/lll.jpg)
+![img](/assets/articles/ic/elements/lll.jpg){:width="300px" height="150px"}
 
 电感两端的电压取决于电流变化的快慢。
 * 如果电流恒定不变 ($ \frac{di}{dt} =0 $)，则电感表现为短路（理想情况下电压为0）。
@@ -61,7 +61,7 @@ $$ V = L⋅ \frac{di}{dt} $$
 
 直流电源5V，负载R=1K，电感L= 1H，求电流最大时的爬升时间？
 
-![img](/assets/articles/ic/elements/imax.jpg)
+![img](/assets/articles/ic/elements/imax.jpg){:width="300px" height="150px"}
 
 在电路合闸瞬间，电感相当于“断路”（电流为 0），电流从 0 开始增长。公式为：
 
@@ -170,4 +170,4 @@ $$ I=C⋅\frac{dv}{dt} $$
 * **定时与延时**。
 * **电压不能突变：** 当电路电压改变时，电容器两端的电压变化需要充电过程，常用于平滑电路中的电压波动。
 
-![img](/assets/articles/ic/elements/licensed-image.jpeg)
+![img](/assets/articles/ic/elements/licensed-image.jpeg){:width="300px" height="150px"}
